@@ -4,7 +4,8 @@
   "private": true,
   "scripts": {
     "start": "node src/app.js",
-    "test": "jest --runInBand"
+    "test": "jest --runInBand",
+    "build": "mkdir -p dist && tar -czf dist/app.tar.gz src public package.json package-lock.json"
   },
   "dependencies": {
     "express": "^5.1.0"
